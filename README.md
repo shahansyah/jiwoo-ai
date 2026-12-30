@@ -1,4 +1,4 @@
-[readme-jiwoo-ai.md](https://github.com/user-attachments/files/37013938/readme-jiwoo-ai.md)
+
 <div align="center">
 
 # 🧠 Jiwoo AI
